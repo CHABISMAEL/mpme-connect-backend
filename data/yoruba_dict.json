@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "description": "Dictionnaire yoruba-français de 50 termes commerciaux pour MPME Connect",
+    "usage": "NLU : détection de termes yoruba dans la saisie vocale pour extraction d'entités",
+    "source": "Termes courants du commerce dans le nord-est du Bénin (Kétou, Pobè, Sakété, Porto-Novo)"
+  },
+
+  "actions": {
+    "tà": {"fr": "vendre", "category": "vente"},
+    "ta": {"fr": "vendre", "category": "vente"},
+    "rà": {"fr": "acheter", "category": "achat"},
+    "ra": {"fr": "acheter", "category": "achat"},
+    "san": {"fr": "payer", "category": "depense"},
+    "sanwó": {"fr": "payer de l'argent", "category": "depense"},
+    "gbà": {"fr": "recevoir", "category": "recette"},
+    "gbà owó": {"fr": "recevoir de l'argent", "category": "recette"},
+    "fún": {"fr": "donner", "category": "depense"},
+    "yọ": {"fr": "retirer", "category": "depense"},
+    "fi pamọ́": {"fr": "épargner", "category": "epargne"},
+    "yá ni owó": {"fr": "emprunter", "category": "emprunt"},
+    "san gbèsè": {"fr": "rembourser une dette", "category": "depense"},
+    "gbé wá": {"fr": "apporter/livrer", "category": "logistique"}
+  },
+
+  "produits": {
+    "àgbàdo": {"fr": "maïs", "category": "agriculture"},
+    "ìrẹsì": {"fr": "riz", "category": "agriculture"},
+    "tòmátì": {"fr": "tomate", "category": "agriculture"},
+    "aṣọ": {"fr": "tissu/pagne", "category": "textile"},
+    "ẹja": {"fr": "poisson", "category": "alimentation"},
+    "ẹran": {"fr": "viande", "category": "alimentation"},
+    "epo": {"fr": "huile", "category": "alimentation"},
+    "gàrí": {"fr": "gari (farine de manioc)", "category": "agriculture"},
+    "àgbọn": {"fr": "noix de coco", "category": "agriculture"},
+    "ata": {"fr": "piment", "category": "agriculture"},
+    "aṣọ òyìnbó": {"fr": "tissu importé", "category": "textile"},
+    "siménti": {"fr": "ciment", "category": "construction"},
+    "àga": {"fr": "chaise", "category": "mobilier"},
+    "kẹ̀kẹ́": {"fr": "vélo/moto", "category": "transport"},
+    "oúnjẹ": {"fr": "nourriture", "category": "alimentation"},
+    "oògùn": {"fr": "médicament", "category": "sante"},
+    "ọṣẹ": {"fr": "savon", "category": "hygiene"},
+    "tákísì": {"fr": "taxi", "category": "transport"}
+  },
+
+  "unites": {
+    "àpò": {"fr": "sac", "type": "contenant"},
+    "kìló": {"fr": "kilogramme", "type": "poids"},
+    "agbọ̀n": {"fr": "panier", "type": "contenant"},
+    "ìdí": {"fr": "tas/botte", "type": "quantite"},
+    "ìgò": {"fr": "bouteille", "type": "contenant"},
+    "àpótí": {"fr": "caisse/carton", "type": "contenant"},
+    "ẹ̀ka": {"fr": "morceau/pièce", "type": "quantite"}
+  },
+
+  "chiffres": {
+    "ọ̀kan": {"fr": "un", "value": 1},
+    "èjì": {"fr": "deux", "value": 2},
+    "ẹ̀ta": {"fr": "trois", "value": 3},
+    "ẹ̀rin": {"fr": "quatre", "value": 4},
+    "àrún": {"fr": "cinq", "value": 5},
+    "ẹ̀fà": {"fr": "six", "value": 6},
+    "èje": {"fr": "sept", "value": 7},
+    "ẹ̀jọ": {"fr": "huit", "value": 8},
+    "ẹ̀sán": {"fr": "neuf", "value": 9},
+    "ẹ̀wá": {"fr": "dix", "value": 10},
+    "ẹgbẹ̀rún": {"fr": "mille", "value": 1000}
+  },
+
+  "expressions_courantes": {
+    "owó mélòó": {"fr": "combien d'argent / quel prix"},
+    "owó": {"fr": "argent"},
+    "ọjà": {"fr": "marché (lieu)"},
+    "gbèsè": {"fr": "dette"},
+    "ṣe iṣẹ́": {"fr": "travailler"},
+    "ilé ìfowópamọ́": {"fr": "banque"},
+    "ọ̀gá": {"fr": "patron / chef"},
+    "èrè": {"fr": "bénéfice/profit"}
+  }
+}

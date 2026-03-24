@@ -1,0 +1,426 @@
+{
+  "_meta": {
+    "description": "Traductions fon et yoruba des offres de crédit P3",
+    "usage": "Chargé par marketplace.py pour enrichir les réponses API en langues locales"
+  },
+
+  "fececam_micro": {
+    "fon": {
+      "name": "Akwɛ̀ jè kpɛví — Gbɛ̌ta tɔn",
+      "description": "Akwɛ̀ jè nú nyɔ̌nu azɔ̌watɔ́ lɛ. É nyɔ́ nú nùsàtɔ́ asíví tɔn lɛ.",
+      "target": "Nyɔ̌nu azɔ̌watɔ́ lɛ, gbɛ̌ta lɛ, azɔ̌ kpɛví lɛ",
+      "garantie": "Mɛ 5 jɛ 10 nɔ ɖè ganjí nú yeɖée",
+      "avantages": [
+        "IFU kpo RCCM kpo ma byɔ ǎ",
+        "Mɛ lɛ nɔ ɖè ganjí nú yeɖée (nǔ ɖebǔ ma byɔ ǎ)",
+        "Akwɛ̀ ɔ nɔ tɔ́n yá (ganxixo 48-72)",
+        "Ye nɔ kplɔ́n azɔ̌ wiwa nú we"
+      ],
+      "etapes": [
+        "Bló gbɛ̌ta mɛ 5 jɛ 10 tɔn",
+        "Hùn akwɛ̀ sísɔ́ ɖó te sín compte ɖo FECECAM",
+        "Sɔ́ akwɛ̀ 10% ɖó te nú sun 1 jɛ 3",
+        "Sɔ́ nǔ byɔ́ akwɛ̀ jè",
+        "Ye nɔ na gbeta tɔn bo na akwɛ̀ ɔ (ganxixo 48-72)"
+      ]
+    },
+    "yoruba": {
+      "name": "Owó àyànfúnni kékeré — Ti ẹgbẹ́",
+      "description": "Owó àyànfúnni fún àwọn obìnrin oníṣòwò. Ó dára fún àwọn alátà ní ọjà.",
+      "target": "Àwọn obìnrin oníṣòwò, àwọn ẹgbẹ́, iṣẹ́ kékeré",
+      "garantie": "Ẹgbẹ́ ènìyàn 5-10 ní ṣe onígbọ̀wọ́ fún ara wọn",
+      "avantages": [
+        "IFU àti RCCM kò nílò",
+        "Ẹgbẹ́ ní ṣe onígbọ̀wọ́ (ohun ìní kò nílò)",
+        "Owó yára jáde (wákàtí 48-72)",
+        "Ìtọ́nisọ́nà lórí ìṣàkóso"
+      ],
+      "etapes": [
+        "Ṣe ẹgbẹ́ ènìyàn 5 sí 10",
+        "Ṣí account ìfipamọ́ ní FECECAM",
+        "Fi 10% owó pamọ́ fún oṣù 1 sí 3",
+        "Fi ìbéèrè owó sílẹ̀",
+        "Ìfọwọ́sí àti ìtújáde owó (wákàtí 48-72)"
+      ]
+    }
+  },
+
+  "fececam_individuel": {
+    "fon": {
+      "name": "Akwɛ̀ jè nú mɛ ɖokpo — MPME",
+      "description": "Akwɛ̀ jè nú MPME e ko ɖó IFU é.",
+      "target": "MPME e ɖó IFU bo ko ɖo azɔ̌ mɛ nú sun 6 é",
+      "garantie": "Nǔ e a ɖó é alǒ mɛ e ɖè ganjí nú we é",
+      "avantages": [
+        "Akwɛ̀ hugǎn micro-crédit tɔn",
+        "Sun 24 jɛ",
+        "RCCM ma byɔ ǎ",
+        "Taux ɖagbe"
+      ],
+      "etapes": [
+        "Sɔ́ IFU towe ɖó te",
+        "Hùn compte ɖo FECECAM",
+        "Sɔ́ nǔ byɔ́ akwɛ̀ jè kpo wěma lɛ kpo",
+        "Ye nɔ kpɔ́n bo na gbeta tɔn (azǎn 3-7)",
+        "Ye na akwɛ̀ ɔ"
+      ]
+    },
+    "yoruba": {
+      "name": "Owó àyànfúnni ẹnìkan — MPME",
+      "description": "Owó àyànfúnni fún MPME tí ó ní ìwọ̀n fọ́ọ̀mù kan.",
+      "target": "MPME tí ó ní IFU, iṣẹ́ tí ó ti lé oṣù 6",
+      "garantie": "Ohun ìní tàbí onígbọ̀wọ́",
+      "avantages": [
+        "Owó pọ̀ ju micro-crédit lọ",
+        "Àkókò tó oṣù 24",
+        "RCCM kò nílò",
+        "Ìdiyele dára fún IMF"
+      ],
+      "etapes": [
+        "Pèsè IFU rẹ",
+        "Ṣí account ní FECECAM",
+        "Fi ìbéèrè owó sílẹ̀ pẹ̀lú àwọn ìwé",
+        "Ìṣàyẹ̀wò àti ìpinnu (ọjọ́ 3-7)",
+        "Ìtújáde owó"
+      ]
+    }
+  },
+
+  "padme_express": {
+    "fon": {
+      "name": "Akwɛ̀ jè yá yá — PADME",
+      "description": "Akwɛ̀ jè yá yá nú nǔ e a ɖó hǔn na wà é. Fonds de roulement.",
+      "target": "Nùsàtɔ́ lɛ, alyanmɛtɔ́ lɛ, azɔ̌watɔ́ kpɛví lɛ",
+      "garantie": "Gbɛ̌ta alǒ nǔ kpɛví ɖé",
+      "avantages": [
+        "Akwɛ̀ ɔ nɔ tɔ́n ɖo ganxixo 24-48 mɛ",
+        "Nǔ ɖaxó ma byɔ ǎ",
+        "Agence lɛ ɖo Bénin bǐ mɛ",
+        "Agent ɖé nɔ xwedó we"
+      ],
+      "etapes": [
+        "Yì agence PADME e sɛ́ we é",
+        "Wlán formulaire ɔ",
+        "Ðɔ xó xá agent crédit ɔ",
+        "Ye nɔ wá kpɔ́n (ganxixo 24)",
+        "Akwɛ̀ ɔ nɔ tɔ́n (ganxixo 24-48)"
+      ]
+    },
+    "yoruba": {
+      "name": "Owó àyànfúnni kíákíá — PADME",
+      "description": "Owó àyànfúnni fún àìní owó ìṣiṣẹ́ tí ó ṣe kíákíá.",
+      "target": "Àwọn oníṣòwò, àwọn oníṣẹ́ ọwọ́, àwọn oníṣẹ́ kékeré",
+      "garantie": "Ẹgbẹ́ onígbọ̀wọ́ tàbí ohun ìní kékeré",
+      "avantages": [
+        "Owó jáde ní wákàtí 24-48",
+        "Ohun ìní ńlá kò nílò",
+        "Àwọn ẹ̀ka ní gbogbo Bénin",
+        "Olùrànlọ́wọ́ kan máa tẹ̀lé ẹ"
+      ],
+      "etapes": [
+        "Lọ sí ẹ̀ka PADME tí ó sún mọ́ ẹ",
+        "Kọ fọ́ọ̀mù ìbéèrè",
+        "Bá olùṣàkóso owó sọ̀rọ̀",
+        "Wọ́n á wá ṣàyẹ̀wò (wákàtí 24)",
+        "Ìtújáde owó (wákàtí 24-48)"
+      ]
+    }
+  },
+
+  "padme_pme": {
+    "fon": {
+      "name": "Akwɛ̀ jè PME — PADME",
+      "description": "Akwɛ̀ jè nú PME e ɖo susu yì nukɔn é. Investissement kpo fonds de roulement kpo.",
+      "target": "PME e ɖó IFU bo nɔ mɔ akwɛ̀ 500 000 FCFA ɖo sun ɖokpo mɛ é",
+      "garantie": "Nǔ e a ɖó é (matériel, nùɖuɖu, xwé)",
+      "avantages": [
+        "Akwɛ̀ hugǎn (jɛ 50 000 000 FCFA)",
+        "Sun 36 jɛ nú a ná sú",
+        "Ye nɔ kplɔ́n azɔ̌ wiwa nú we",
+        "Taux ɖagbe nú PME"
+      ],
+      "etapes": [
+        "Kplá IFU kpo plan d'affaires kpo wá",
+        "Ye nɔ kpɔ́n azɔ̌ towe sín fí",
+        "Sɔ́ nǔ byɔ́ akwɛ̀ jè",
+        "Comité nɔ na gbeta tɔn (azǎn 5-10)",
+        "Ye nɔ na akwɛ̀ ɔ"
+      ]
+    },
+    "yoruba": {
+      "name": "Owó àyànfúnni PME — PADME",
+      "description": "Owó fún àwọn PME tí ń dàgbà. Ìdókòwò àti owó ìṣiṣẹ́.",
+      "target": "PME tí ó ní IFU, owó tí ó ń wọlé > 500 000 FCFA lóṣooṣù",
+      "garantie": "Ohun ìní (ẹ̀rọ, ọjà, ilé)",
+      "avantages": [
+        "Owó pọ̀ (títí dé 50 000 000 FCFA)",
+        "Àkókò tó oṣù 36 láti san padà",
+        "Ìtọ́nisọ́nà lórí iṣẹ́ rẹ",
+        "Ìdiyele dára fún PME"
+      ],
+      "etapes": [
+        "Mú IFU àtiètò iṣẹ́ rẹ wá",
+        "Wọ́n máa wá wo iṣẹ́ rẹ",
+        "Fi ìbéèrè owó sílẹ̀",
+        "Ìgbìmọ̀ máa ṣe ìpinnu (ọjọ́ 5-10)",
+        "Ìtújáde owó"
+      ]
+    }
+  },
+
+  "ecobank_xpress": {
+    "fon": {
+      "name": "Ecobank Xpress PME",
+      "description": "Akwɛ̀ jè yá yá nú PME gbɔn application Ecobank Mobile jí.",
+      "target": "PME e ko ɖo alɔkpa mɛ, Ecobank Mobile zántɔ́ lɛ",
+      "garantie": "Akwɛ̀ towe lɛ nɔ wá ɖo Ecobank + nǔ e a ɖó é",
+      "avantages": [
+        "Akwɛ̀ ɔ nɔ tɔ́n yá (ganxixo 48)",
+        "A sixu byɔ́ gbɔn telephone jí",
+        "Taux ɖagbe",
+        "Nǔ ma byɔ kaka ǎ"
+      ],
+      "etapes": [
+        "Hùn compte Ecobank",
+        "Zán Ecobank Mobile nú sun 3 dín",
+        "Byɔ́ akwɛ̀ jè gbɔn app ɔ jí",
+        "Ye nɔ na gbeta tɔn yá (ganxixo 48)",
+        "Akwɛ̀ ɔ nɔ jɛ compte towe mɛ"
+      ]
+    },
+    "yoruba": {
+      "name": "Ecobank Xpress PME",
+      "description": "Owó àyànfúnni kíákíá fún PME nípasẹ̀ app Ecobank Mobile.",
+      "target": "PME tí ó ní ìwé, àwọn tí ń lo Ecobank Mobile",
+      "garantie": "Ìdásílẹ̀ owó tí ó ń wọlé + ohun ìní",
+      "avantages": [
+        "Owó yára jáde (wákàtí 48)",
+        "O lè béèrè lórí fóònù",
+        "Ìdiyele dára",
+        "Ohun tí a nílò kò pọ̀"
+      ],
+      "etapes": [
+        "Ṣí account Ecobank",
+        "Lo Ecobank Mobile fún oṣù 3 ṣáájú",
+        "Béèrè owó nípasẹ̀ app",
+        "Ìfọwọ́sí kíákíá (wákàtí 48)",
+        "Owó máa wọ account rẹ"
+      ]
+    }
+  },
+
+  "boa_entreprendre": {
+    "fon": {
+      "name": "BOA Azɔ̌ bíbɛ́",
+      "description": "Akwɛ̀ jè nú PME Bénin tɔn e ɖo susu yì nukɔn é.",
+      "target": "PME e ko ɖo alɔkpa mɛ bo ko ɖo azɔ̌ mɛ nú xwè 2+ é",
+      "garantie": "Xwé, nǔ e a ɖó ɖo azɔ̌ mɛ é, alǒ caution banque tɔn",
+      "avantages": [
+        "Akwɛ̀ ɖaxó (jɛ 100 000 000 FCFA)",
+        "Sun 60 jɛ nú a ná sú",
+        "Ye nɔ d'alɔ PME lɛ tawun",
+        "Agence lɛ ɖo Bénin bǐ mɛ"
+      ],
+      "etapes": [
+        "Kplá IFU, RCCM kpo bilan xwè 2 tɔn kpo wá",
+        "Sɔ́ plan d'affaires ɖó te",
+        "BOA nɔ kpɔ́n azɔ̌ towe sín fí",
+        "Comité nɔ na gbeta tɔn (azǎn 10-15)",
+        "Ye wlán akɔ́ bo na akwɛ̀ ɔ"
+      ]
+    },
+    "yoruba": {
+      "name": "BOA Iṣẹ́ Ṣíṣe",
+      "description": "Owó fún àwọn PME ní Bénin tí ń dàgbà.",
+      "target": "PME tí ó ní ìwé tí ó ti ń ṣiṣẹ́ fún ọdún 2+",
+      "garantie": "Ilé, ohun ìní iṣẹ́, tàbí ẹ̀rí banki",
+      "avantages": [
+        "Owó púpọ̀ (títí dé 100 000 000 FCFA)",
+        "Àkókò tó oṣù 60 láti san padà",
+        "Ìtìlẹ́yìn àkànṣe fún PME",
+        "Ọ́fíìsì wà ní gbogbo Bénin"
+      ],
+      "etapes": [
+        "Mú IFU, RCCM àti ìṣirò ọdún 2 wá",
+        "Pèsè ètò iṣẹ́ rẹ",
+        "BOA máa wá wo iṣẹ́ rẹ",
+        "Ìgbìmọ̀ máa ṣe ìpinnu (ọjọ́ 10-15)",
+        "Ṣe àdéhùn kí owó sì jáde"
+      ]
+    }
+  },
+
+  "coris_pme": {
+    "fon": {
+      "name": "Coris PME Plus",
+      "description": "Akwɛ̀ jè nú PME — investissement kpo fonds de roulement kpo.",
+      "target": "PME e nɔ wlán akwɛ̀ tɔn lɛ dó ganji é",
+      "garantie": "Xwé alǒ nǔ e a ɖó é",
+      "avantages": [
+        "Taux ɖagbe tawun nú PME",
+        "Investissement kpo fonds de roulement kpo bǐ",
+        "Ye nɔ d'alɔ we ɖo azɔ̌ mɛ",
+        "Akwɛ̀ ɖaxó (jɛ 75 000 000 FCFA)"
+      ],
+      "etapes": [
+        "Kplá IFU, RCCM kpo bilan lɛ kpo wá",
+        "Sɔ́ plan d'affaires ɖó te",
+        "Ye nɔ kpɔ́n azɔ̌ towe",
+        "Comité na gbeta tɔn (azǎn 7-15)",
+        "Ye wlán akɔ́ bo na akwɛ̀ ɔ"
+      ]
+    },
+    "yoruba": {
+      "name": "Coris PME Plus",
+      "description": "Owó fún PME — ìdókòwò àti owó ìṣiṣẹ́.",
+      "target": "PME tí ó ní ìṣirò owó dáradára",
+      "garantie": "Ilé tàbí ohun ìní",
+      "avantages": [
+        "Ìdiyele dáradára fún PME",
+        "Fún ìdókòwò àti owó ìṣiṣẹ́",
+        "Ìtìlẹ́yìn nínú iṣẹ́ rẹ",
+        "Owó púpọ̀ (títí dé 75 000 000 FCFA)"
+      ],
+      "etapes": [
+        "Mú IFU, RCCM àti ìṣirò owó wá",
+        "Pèsè ètò iṣẹ́ rẹ",
+        "Wọ́n máa ṣàyẹ̀wò iṣẹ́ rẹ",
+        "Ìgbìmọ̀ máa ṣe ìpinnu (ọjọ́ 7-15)",
+        "Ṣe àdéhùn kí owó sì jáde"
+      ]
+    }
+  },
+
+  "fnm_micro": {
+    "fon": {
+      "name": "Akwɛ̀ jè Tò ɔ tɔn — FNM",
+      "description": "Tuto akwɛ̀ jè tò ɔ tɔn nú mɛ e ma ɖó nǔ kaka ǎ lɛ é kpo MPME lɛ kpo.",
+      "target": "Nyɔ̌nu lɛ, mɛ winnyáwinnyá lɛ, MPME gletoxo kpo toxo mɛ tɔn kpo",
+      "garantie": "Gbɛ̌ta alǒ akwɛ̀ kpɛví ɖé sísɔ́ ɖó te",
+      "avantages": [
+        "Taux kpɛví tawun (3-8%)",
+        "IFU kpo RCCM kpo ma byɔ ǎ",
+        "Tuto tò ɔ tɔn — é nɔ nɔ te",
+        "Nyɔ̌nu lɛ kpo mɛ winnyáwinnyá lɛ kpo jɛ nukɔn",
+        "Nǔ ɖebǔ ma byɔ ǎ"
+      ],
+      "etapes": [
+        "Yì FNM sín xɔ alǒ kpannukɔn tɔn",
+        "Bló gbɛ̌ta (nú micro-crédit solidaire)",
+        "Wlán formulaire bo na wěma lɛ",
+        "Kplɔ́n nǔ dó akwɛ̀ zinzan wú (azǎn 2, é byɔ dandan)",
+        "Ye na gbeta tɔn bo na akwɛ̀ ɔ"
+      ]
+    },
+    "yoruba": {
+      "name": "Owó àyànfúnni Orílẹ̀-èdè — FNM",
+      "description": "Ètò ìjọba fún owó àyànfúnni kékeré fún àwọn ènìyàn tí kò lówó àti MPME.",
+      "target": "Àwọn obìnrin, àwọn ọ̀dọ́, MPME ní ìgbèríko àti ìlú",
+      "garantie": "Ẹgbẹ́ onígbọ̀wọ́ tàbí owó kékeré fífipamọ́",
+      "avantages": [
+        "Ìdiyele kékeré púpọ̀ (3-8%)",
+        "IFU àti RCCM kò nílò",
+        "Ètò ìjọba — ó wà títí",
+        "Àwọn obìnrin àti ọ̀dọ́ ni àkọ́kọ́",
+        "Ohun ìní kò nílò"
+      ],
+      "etapes": [
+        "Lọ sí ọ́fíìsì FNM tàbí alábàáṣiṣẹ́pọ̀",
+        "Ṣe ẹgbẹ́ (fún micro-crédit)",
+        "Kọ fọ́ọ̀mù kí o sì fún wọn ní àwọn ìwé",
+        "Kọ́ nípa lílo owó (ọjọ́ 2, ó jẹ́ dandan)",
+        "Ìfọwọ́sí àti ìtújáde owó"
+      ]
+    }
+  },
+
+  "fnpeej_jeunes": {
+    "fon": {
+      "name": "Akwɛ̀ jè nú mɛ winnyáwinnyá — FNPEEJ",
+      "description": "Akwɛ̀ jè nú mɛ winnyáwinnyá azɔ̌watɔ́ (xwè 18-40) e ɖó nǔ e ye jló na wà é.",
+      "target": "Mɛ winnyáwinnyá azɔ̌watɔ́ xwè 18-40 e ɖó business plan é",
+      "garantie": "Business plan e è yí gbè na é + kplɔ́n FNPEEJ tɔn",
+      "avantages": [
+        "Taux ɖagbe tawun (3-5%)",
+        "Akwɛ̀ jɛ 20M FCFA",
+        "Kplɔ́n kpo alɔdo kpo ɖ'emɛ",
+        "A sixu bɛ́ sú gudo tɔn (sun 3-6)",
+        "Nǔ yɔyɔ̌ lɛ nɔ jɛ nukɔn"
+      ],
+      "etapes": [
+        "Wlán nyikɔ ɖo FNPEEJ sín site jí alǒ agence",
+        "Sɔ́ business plan ɖó te",
+        "Xwedó kplɔ́n FNPEEJ tɔn (azǎn 5)",
+        "Sɔ́ wěma lɛ bǐ ɖó kpɔ́",
+        "Ye nɔ kpɔ́n bo na gbeta tɔn (azǎn 15-30)",
+        "Akwɛ̀ ɔ nɔ tɔ́n"
+      ]
+    },
+    "yoruba": {
+      "name": "Owó àyànfúnni fún Ọ̀dọ́ — FNPEEJ",
+      "description": "Owó fún àwọn ọ̀dọ́ oníṣòwò (ọdún 18-40) tí ó ní ètò iṣẹ́ tí ó dára.",
+      "target": "Àwọn ọ̀dọ́ oníṣòwò ọdún 18-40 tí ó ní business plan",
+      "garantie": "Business plan tí a fọwọ́ sí + ìkẹ́kọ̀ọ́ FNPEEJ",
+      "avantages": [
+        "Ìdiyele dára jù lọ (3-5%)",
+        "Owó tító 20M FCFA",
+        "Ìkẹ́kọ̀ọ́ àti ìtọ́nisọ́nà wà nínú",
+        "O lè bẹ̀rẹ̀ sísanpadà lẹ́yìn oṣù 3-6",
+        "Àwọn ètò tuntun ni àkọ́kọ́"
+      ],
+      "etapes": [
+        "Forúkọ sílẹ̀ lórí ojú-ìwé FNPEEJ tàbí ní ẹ̀ka",
+        "Múra business plan",
+        "Lọ sí ìkẹ́kọ̀ọ́ FNPEEJ (ọjọ́ 5)",
+        "Fi gbogbo àwọn ìwé sílẹ̀",
+        "Wọ́n á ṣàyẹ̀wò (ọjọ́ 15-30)",
+        "Ìtújáde owó"
+      ]
+    }
+  },
+
+  "_ui_labels": {
+    "fon": {
+      "montant": "Akwɛ̀ nabi",
+      "taux": "Taux",
+      "duree": "Hwenu nabi",
+      "mois": "sun",
+      "mensualite": "Sun ɖokpo ɖokpo tɔn",
+      "garantie": "Nǔ e è byɔ é",
+      "documents": "Wěma e è byɔ lɛ",
+      "etapes": "Afɔ e è ɖó na ɖè lɛ",
+      "avantages": "Nǔ ɖagbe lɛ",
+      "compatible": "É sɔgbe nú we",
+      "non_compatible": "É ma sɔgbe nú we ǎ",
+      "presque": "É ɖo kpɛ́ɖɛ́",
+      "voir_detail": "Kpɔ́n nǔ lɛ bǐ",
+      "simuler": "Kpɔ́n akwɛ̀ nabi a na sú sun ɖokpo ɖokpo",
+      "demander": "Byɔ́ akwɛ̀ elɔ",
+      "institution": "Fí e akwɛ̀ ɔ nɔ gosin é",
+      "score_requis": "Score e è byɔ é",
+      "catalogue": "Akwɛ̀ jè e ɖè lɛ",
+      "meilleure_offre": "Ee ɖagbe hugǎn é"
+    },
+    "yoruba": {
+      "montant": "Iye owó",
+      "taux": "Ìdiyele",
+      "duree": "Àkókò",
+      "mois": "oṣù",
+      "mensualite": "Owó oṣù kọ̀ọ̀kan",
+      "garantie": "Ohun tí a nílò",
+      "documents": "Àwọn ìwé tí a nílò",
+      "etapes": "Àwọn ìgbésẹ̀",
+      "avantages": "Àwọn àǹfààní",
+      "compatible": "Ó bá ọ mu",
+      "non_compatible": "Kò bá ọ mu",
+      "presque": "Ó fẹ́rẹ̀ẹ́ bá ọ mu",
+      "voir_detail": "Wo gbogbo rẹ̀",
+      "simuler": "Wo iye owó tí ẹ máa san lóṣooṣù",
+      "demander": "Béèrè fún owó yìí",
+      "institution": "Ibi tí owó ti ń wá",
+      "score_requis": "Score tí a nílò",
+      "catalogue": "Àwọn owó àyànfúnni tí ó wà",
+      "meilleure_offre": "Èyí tí ó dára jù lọ"
+    }
+  }
+}

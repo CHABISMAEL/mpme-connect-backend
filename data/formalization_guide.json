@@ -1,0 +1,219 @@
+{
+  "ifu": {
+    "name": "Identifiant Fiscal Unique (IFU)",
+    "description": "Numéro d'identification fiscale obligatoire pour toute activité commerciale au Bénin.",
+    "pourquoi": "Sans IFU, vous ne pouvez pas émettre de factures officielles, répondre à des marchés publics, ni accéder aux crédits bancaires formels.",
+    "cout": "Gratuit",
+    "delai": "24 à 72 heures",
+    "documents_requis": [
+      "Pièce d'identité (CNI, passeport ou CIP)",
+      "Certificat de résidence ou facture récente (SBEE/SONEB)",
+      "2 photos d'identité",
+      "Copie du RCCM (si déjà obtenu, sinon pas obligatoire pour les très petites entreprises)"
+    ],
+    "demarche_en_ligne": {
+      "url": "https://ifu.impots.bj",
+      "instructions": "Créez un compte → Remplissez le formulaire → Téléchargez vos documents → Recevez votre IFU par email/SMS"
+    },
+    "demarche_physique": [
+      {
+        "lieu": "Direction Générale des Impôts (DGI) - Siège",
+        "adresse": "Avenue Jean-Paul II, Cotonou",
+        "telephone": "+229 21 30 04 20",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 15h-18h30"
+      },
+      {
+        "lieu": "Centre des Impôts de Cotonou (CDI)",
+        "adresse": "Quartier Ganhi, près du marché Dantokpa, Cotonou",
+        "telephone": "+229 21 31 42 42",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 15h-18h30"
+      },
+      {
+        "lieu": "Centre des Impôts de Porto-Novo",
+        "adresse": "Avenue du Gouverneur Bayol, Porto-Novo",
+        "telephone": "+229 20 21 32 55",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 15h-18h30"
+      },
+      {
+        "lieu": "Centre des Impôts de Parakou",
+        "adresse": "Quartier administratif, Parakou",
+        "telephone": "+229 23 61 01 12",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 15h-18h30"
+      }
+    ],
+    "conseil": "Allez tôt le matin (avant 9h) pour éviter la file. Le processus en ligne est plus rapide si vous avez un smartphone."
+  },
+
+  "rccm": {
+    "name": "Registre du Commerce et du Crédit Mobilier (RCCM)",
+    "description": "Immatriculation officielle de votre entreprise au registre du commerce. Obligatoire pour toute activité commerciale formelle.",
+    "pourquoi": "Le RCCM prouve l'existence légale de votre entreprise. Sans lui, impossible d'ouvrir un compte bancaire professionnel ou de signer des contrats officiels.",
+    "cout": "15 000 à 50 000 FCFA selon le type d'entreprise (entreprise individuelle vs SARL)",
+    "delai": "24 à 72 heures via le guichet unique, 5-7 jours par voie classique",
+    "documents_requis": [
+      "Pièce d'identité (CNI, passeport ou CIP)",
+      "Certificat de résidence ou facture SBEE/SONEB",
+      "2 photos d'identité",
+      "Déclaration d'activité (formulaire fourni sur place)",
+      "Plan de localisation du lieu d'activité",
+      "Casier judiciaire (bulletin n°3) — disponible au tribunal"
+    ],
+    "demarche_en_ligne": {
+      "url": "https://monentreprise.bj",
+      "instructions": "Plateforme APIEx (Agence de Promotion des Investissements et Exportations). Créez un compte → Choisissez le type d'entreprise → Remplissez le formulaire → Payez en ligne → Recevez votre RCCM."
+    },
+    "demarche_physique": [
+      {
+        "lieu": "Guichet Unique de Formalisation des Entreprises (GUFE) - Cotonou",
+        "adresse": "APIEx, Boulevard de la Marina, Immeuble PNUD, Cotonou",
+        "telephone": "+229 21 31 32 46",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 14h-17h30"
+      },
+      {
+        "lieu": "Guichet Unique de Formalisation (GUFE) - Porto-Novo",
+        "adresse": "Tribunal de Commerce, Porto-Novo",
+        "telephone": "+229 20 21 48 00",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 14h-17h30"
+      },
+      {
+        "lieu": "Guichet Unique de Formalisation (GUFE) - Parakou",
+        "adresse": "Tribunal de Commerce, Parakou",
+        "telephone": "+229 23 61 17 50",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 14h-17h30"
+      },
+      {
+        "lieu": "Maison de l'Entreprise du Bénin (MEB)",
+        "adresse": "Carrefour des 3 banques, Cotonou",
+        "telephone": "+229 21 30 80 80",
+        "horaires": "Lundi-Vendredi 8h-16h"
+      }
+    ],
+    "conseil": "Passez par monentreprise.bj ou le GUFE, c'est le plus rapide. Évitez les intermédiaires non officiels qui facturent 3x le prix."
+  },
+
+  "cnss": {
+    "name": "Caisse Nationale de Sécurité Sociale (CNSS)",
+    "description": "Inscription obligatoire dès que vous avez au moins un employé (même un apprenti rémunéré).",
+    "pourquoi": "La CNSS protège vos employés (accidents, maternité, retraite). C'est aussi un critère de sérieux pour les banques et partenaires.",
+    "cout": "Gratuit (l'inscription). Les cotisations = 22,4% du salaire brut (15,4% employeur + 3,6% employé + 3,4% risques pro)",
+    "delai": "1 à 5 jours ouvrables",
+    "documents_requis": [
+      "Copie de l'IFU",
+      "Copie du RCCM",
+      "Pièce d'identité du dirigeant",
+      "Liste des employés avec dates de naissance et salaires",
+      "Plan de localisation de l'entreprise"
+    ],
+    "demarche_en_ligne": {
+      "url": "https://www.cnss.bj",
+      "instructions": "Le site permet de télécharger les formulaires. L'inscription en ligne complète est en cours de déploiement — pour l'instant, il faut déposer le dossier physiquement."
+    },
+    "demarche_physique": [
+      {
+        "lieu": "CNSS - Direction Générale",
+        "adresse": "Avenue du Nouveau Port, Cotonou",
+        "telephone": "+229 21 31 34 48",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 14h30-17h30"
+      },
+      {
+        "lieu": "CNSS - Agence de Porto-Novo",
+        "adresse": "Boulevard Lagunaire, Porto-Novo",
+        "telephone": "+229 20 21 26 68",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 14h30-17h30"
+      },
+      {
+        "lieu": "CNSS - Agence de Parakou",
+        "adresse": "Quartier Banikanni, Parakou",
+        "telephone": "+229 23 61 04 20",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 14h30-17h30"
+      },
+      {
+        "lieu": "CNSS - Agence d'Abomey-Calavi",
+        "adresse": "Carrefour Togoudo, Abomey-Calavi",
+        "telephone": "+229 21 04 56 78",
+        "horaires": "Lundi-Vendredi 8h-12h30 / 14h30-17h30"
+      }
+    ],
+    "conseil": "Inscrivez-vous dès que vous avez un employé. En cas de contrôle sans CNSS, l'amende peut aller jusqu'à 500 000 FCFA + rappel des cotisations."
+  },
+
+  "compte_bancaire": {
+    "name": "Compte Bancaire Professionnel",
+    "description": "Séparer les finances personnelles et professionnelles est essentiel pour la crédibilité et l'accès au crédit.",
+    "pourquoi": "Les banques et IMF ne prêtent qu'aux entreprises avec un historique bancaire. Un compte pro montre que vous êtes sérieux.",
+    "cout": "0 à 10 000 FCFA/mois selon la banque. Beaucoup de banques offrent la gratuité la première année.",
+    "delai": "1 à 3 jours ouvrables",
+    "documents_requis": [
+      "Pièce d'identité",
+      "IFU (recommandé mais pas toujours obligatoire pour les microentreprises)",
+      "Justificatif de domicile ou d'activité",
+      "Dépôt initial (variable : 5 000 à 25 000 FCFA)"
+    ],
+    "options": [
+      {
+        "institution": "FECECAM",
+        "type": "Microfinance",
+        "avantage": "Accessible sans IFU pour les très petites entreprises. Réseau de caisses locales dans tout le Bénin.",
+        "telephone": "+229 21 31 30 82",
+        "site": "https://www.fececam.bj"
+      },
+      {
+        "institution": "PADME",
+        "type": "Microfinance",
+        "avantage": "Spécialisé PME. Crédit progressif dès 50 000 FCFA. Accompagnement personnalisé.",
+        "telephone": "+229 21 30 78 81",
+        "site": ""
+      },
+      {
+        "institution": "Ecobank Bénin",
+        "type": "Banque",
+        "avantage": "Compte Xpress (mobile banking). Agences partout. IFU requis.",
+        "telephone": "+229 21 31 40 24",
+        "site": "https://www.ecobank.com/bj"
+      },
+      {
+        "institution": "BOA Bénin (Bank of Africa)",
+        "type": "Banque",
+        "avantage": "Offre PME dédiée. Bon réseau d'agences.",
+        "telephone": "+229 21 31 32 28",
+        "site": "https://www.boabenin.com"
+      },
+      {
+        "institution": "Coris Bank",
+        "type": "Banque",
+        "avantage": "Offres compétitives pour les PME. Agences à Cotonou et grandes villes.",
+        "telephone": "+229 21 31 73 73",
+        "site": "https://www.coris-bank.com"
+      }
+    ],
+    "conseil": "Commencez par une microfinance (FECECAM, PADME) si vous n'avez pas encore l'IFU. Ouvrez un compte bancaire classique quand votre CA dépasse 500 000 FCFA/mois."
+  },
+
+  "comptabilite": {
+    "name": "Tenue de Comptabilité",
+    "description": "Enregistrer régulièrement vos recettes et dépenses, même dans un simple cahier.",
+    "pourquoi": "C'est la base de votre score de maturité. Les IMF et banques veulent voir que vous connaissez vos chiffres.",
+    "cout": "Gratuit (avec MPME Connect) ou 5 000-15 000 FCFA/mois pour un comptable",
+    "options_accompagnement": [
+      {
+        "organisme": "Centre de Gestion Agréé (CGA)",
+        "service": "Accompagnement comptable et fiscal pour les petites entreprises",
+        "adresse": "Plusieurs CGA à Cotonou — se renseigner à la DGI",
+        "cout": "Adhésion ~25 000 FCFA/an"
+      },
+      {
+        "organisme": "Maison de l'Entreprise du Bénin (MEB)",
+        "service": "Formation et accompagnement gratuit pour les entrepreneurs",
+        "adresse": "Carrefour des 3 banques, Cotonou",
+        "telephone": "+229 21 30 80 80",
+        "site": ""
+      },
+      {
+        "organisme": "MPME Connect (cette application)",
+        "service": "Saisie simplifiée de vos transactions, même vocale. Calcul automatique de votre CA.",
+        "cout": "Gratuit (version de base)"
+      }
+    ],
+    "conseil": "Commencez par noter CHAQUE vente et CHAQUE achat dans l'app. En 30 jours, votre score de maturité augmentera significativement."
+  }
+}

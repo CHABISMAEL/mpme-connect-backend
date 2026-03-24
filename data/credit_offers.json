@@ -1,0 +1,672 @@
+{
+  "_meta": {
+    "description": "Catalogue des offres de crédit pour MPME au Bénin",
+    "source": "Offres réelles des institutions financières béninoises (2024-2026)",
+    "usage": "P3 — Place de marché de crédit : matching profil MPME → offres éligibles"
+  },
+  "offers": [
+    {
+      "id": "fececam_micro",
+      "institution": {
+        "name": "FECECAM",
+        "type": "imf",
+        "logo": "fececam.png",
+        "description": "Faîtière des Caisses d'Épargne et de Crédit Agricole Mutuel",
+        "contact": {
+          "telephone": "+229 21 31 44 20",
+          "email": "info@fececam.bj",
+          "site_web": "https://www.fececam.bj",
+          "siege": "Boulevard de la Marina, Cotonou"
+        },
+        "agences": [
+          "Cotonou-Ganhi",
+          "Dantokpa",
+          "Porto-Novo",
+          "Parakou",
+          "Abomey-Calavi",
+          "Bohicon"
+        ]
+      },
+      "product": {
+        "name": "Micro-Crédit Solidaire",
+        "description": "Crédit de groupe pour les femmes entrepreneures. Idéal pour les vendeuses du marché.",
+        "type": "microfinance",
+        "target": "Femmes entrepreneures, groupes solidaires, petits commerces"
+      },
+      "conditions": {
+        "montant_min": 50000,
+        "montant_max": 500000,
+        "taux_annuel_min": 18,
+        "taux_annuel_max": 24,
+        "duree_min_mois": 3,
+        "duree_max_mois": 12,
+        "score_min": 15,
+        "requires_ifu": false,
+        "requires_rccm": false,
+        "requires_cnss": false,
+        "requires_bank_account": false,
+        "garantie": "Caution solidaire (groupe de 5-10 personnes)",
+        "epargne_prealable": "10% du montant demandé",
+        "anciennete_min_mois": 0,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Pas besoin d'IFU ni de RCCM",
+        "Caution solidaire (pas de garantie matérielle)",
+        "Décaissement rapide (48-72h)",
+        "Accompagnement en gestion"
+      ],
+      "process": {
+        "etapes": [
+          "Constituer un groupe de 5-10 personnes",
+          "Ouvrir un compte d'épargne à la FECECAM",
+          "Épargner 10% du montant pendant 1-3 mois",
+          "Déposer la demande de crédit",
+          "Validation et décaissement (48-72h)"
+        ],
+        "documents": [
+          "Pièce d'identité",
+          "Photo d'identité",
+          "Justificatif d'activité"
+        ]
+      },
+      "tags": [
+        "femmes",
+        "groupe",
+        "sans_garantie",
+        "rapide",
+        "debutant"
+      ]
+    },
+    {
+      "id": "fececam_individuel",
+      "institution": {
+        "name": "FECECAM",
+        "type": "imf",
+        "logo": "fececam.png",
+        "contact": {
+          "telephone": "+229 21 31 44 20",
+          "site_web": "https://www.fececam.bj"
+        }
+      },
+      "product": {
+        "name": "Crédit Individuel MPME",
+        "description": "Crédit individuel pour les MPME ayant un minimum de formalisation.",
+        "type": "credit_pme",
+        "target": "MPME avec IFU, activité de plus de 6 mois"
+      },
+      "conditions": {
+        "montant_min": 200000,
+        "montant_max": 5000000,
+        "taux_annuel_min": 15,
+        "taux_annuel_max": 20,
+        "duree_min_mois": 6,
+        "duree_max_mois": 24,
+        "score_min": 35,
+        "requires_ifu": true,
+        "requires_rccm": false,
+        "requires_cnss": false,
+        "requires_bank_account": true,
+        "garantie": "Garantie matérielle ou caution personnelle",
+        "epargne_prealable": "15% du montant",
+        "anciennete_min_mois": 6,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Montant plus élevé qu'un micro-crédit",
+        "Durée flexible jusqu'à 24 mois",
+        "Pas de RCCM requis",
+        "Taux compétitif pour une IMF"
+      ],
+      "process": {
+        "etapes": [
+          "Présenter son IFU et justificatif d'activité",
+          "Ouvrir un compte FECECAM",
+          "Constituer l'épargne préalable (15%)",
+          "Déposer le dossier complet",
+          "Étude du dossier (5-7 jours)",
+          "Décaissement"
+        ],
+        "documents": [
+          "IFU",
+          "Pièce d'identité",
+          "Justificatif de domicile",
+          "Relevé d'activité 3 mois"
+        ]
+      },
+      "tags": [
+        "individuel",
+        "ifu",
+        "pme",
+        "moyen_terme"
+      ]
+    },
+    {
+      "id": "padme_express",
+      "institution": {
+        "name": "PADME",
+        "type": "imf",
+        "logo": "padme.png",
+        "description": "Association pour la Promotion et l'Appui au Développement de Micro-Entreprises",
+        "contact": {
+          "telephone": "+229 21 31 36 90",
+          "email": "info@padme-benin.org",
+          "site_web": "https://www.padme-benin.org",
+          "siege": "Carré 780, Quartier Gbégamey, Cotonou"
+        },
+        "agences": [
+          "Cotonou",
+          "Porto-Novo",
+          "Parakou",
+          "Abomey",
+          "Lokossa",
+          "Natitingou"
+        ]
+      },
+      "product": {
+        "name": "Crédit Express PADME",
+        "description": "Crédit rapide pour les besoins urgents de fonds de roulement.",
+        "type": "microfinance",
+        "target": "Commerçants, artisans, petits entrepreneurs"
+      },
+      "conditions": {
+        "montant_min": 50000,
+        "montant_max": 1000000,
+        "taux_annuel_min": 18,
+        "taux_annuel_max": 22,
+        "duree_min_mois": 3,
+        "duree_max_mois": 12,
+        "score_min": 20,
+        "requires_ifu": false,
+        "requires_rccm": false,
+        "requires_cnss": false,
+        "requires_bank_account": false,
+        "garantie": "Caution solidaire ou garantie matérielle légère",
+        "epargne_prealable": "10%",
+        "anciennete_min_mois": 3,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Décaissement en 24-48h",
+        "Pas de garantie lourde",
+        "Réseau d'agences dans tout le Bénin",
+        "Suivi personnalisé par un agent"
+      ],
+      "process": {
+        "etapes": [
+          "Se rendre à l'agence PADME la plus proche",
+          "Remplir le formulaire de demande",
+          "Entretien avec un agent de crédit",
+          "Vérification terrain (24h)",
+          "Décaissement (24-48h après validation)"
+        ],
+        "documents": [
+          "Pièce d'identité",
+          "Photo",
+          "Justificatif d'activité (attestation de place au marché, etc.)"
+        ]
+      },
+      "tags": [
+        "rapide",
+        "fonds_roulement",
+        "sans_garantie",
+        "accessible"
+      ]
+    },
+    {
+      "id": "padme_pme",
+      "institution": {
+        "name": "PADME",
+        "type": "imf",
+        "logo": "padme.png",
+        "contact": {
+          "telephone": "+229 21 31 36 90",
+          "site_web": "https://www.padme-benin.org"
+        }
+      },
+      "product": {
+        "name": "Crédit PME PADME",
+        "description": "Financement structuré pour les PME en croissance. Investissement et fonds de roulement.",
+        "type": "credit_pme",
+        "target": "PME formalisées avec IFU, CA > 500 000 FCFA/mois"
+      },
+      "conditions": {
+        "montant_min": 1000000,
+        "montant_max": 10000000,
+        "taux_annuel_min": 12,
+        "taux_annuel_max": 18,
+        "duree_min_mois": 6,
+        "duree_max_mois": 36,
+        "score_min": 45,
+        "requires_ifu": true,
+        "requires_rccm": true,
+        "requires_cnss": false,
+        "requires_bank_account": true,
+        "garantie": "Garantie matérielle (équipement, stock, immobilier)",
+        "epargne_prealable": "20%",
+        "anciennete_min_mois": 12,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Montants élevés jusqu'à 10M FCFA",
+        "Durée longue jusqu'à 36 mois",
+        "Taux négociable selon le profil",
+        "Possibilité de différé de remboursement"
+      ],
+      "process": {
+        "etapes": [
+          "Préparer un business plan simplifié",
+          "Rassembler les documents (IFU, RCCM, comptes)",
+          "Déposer le dossier à l'agence",
+          "Étude approfondie (7-14 jours)",
+          "Comité de crédit",
+          "Décaissement"
+        ],
+        "documents": [
+          "IFU",
+          "RCCM",
+          "Business plan",
+          "Relevés bancaires 6 mois",
+          "Garantie matérielle"
+        ]
+      },
+      "tags": [
+        "pme",
+        "investissement",
+        "croissance",
+        "formalise"
+      ]
+    },
+    {
+      "id": "ecobank_xpress",
+      "institution": {
+        "name": "Ecobank",
+        "type": "banque",
+        "logo": "ecobank.png",
+        "description": "Banque panafricaine, leader du digital banking au Bénin",
+        "contact": {
+          "telephone": "+229 21 31 40 24",
+          "email": "eaborelais@ecobank.com",
+          "site_web": "https://www.ecobank.com/bj",
+          "siege": "Rue du Gouverneur Bayol, Cotonou"
+        },
+        "agences": [
+          "Cotonou Centre",
+          "Ganhi",
+          "Akpakpa",
+          "Calavi",
+          "Porto-Novo",
+          "Parakou"
+        ]
+      },
+      "product": {
+        "name": "Ecobank Xpress PME",
+        "description": "Crédit digital rapide pour les PME via l'application Ecobank Mobile.",
+        "type": "credit_pme",
+        "target": "PME formalisées, utilisateurs Ecobank Mobile"
+      },
+      "conditions": {
+        "montant_min": 500000,
+        "montant_max": 15000000,
+        "taux_annuel_min": 9.5,
+        "taux_annuel_max": 15,
+        "duree_min_mois": 6,
+        "duree_max_mois": 36,
+        "score_min": 50,
+        "requires_ifu": true,
+        "requires_rccm": true,
+        "requires_cnss": false,
+        "requires_bank_account": true,
+        "garantie": "Domiciliation de revenus + garantie matérielle",
+        "epargne_prealable": "Aucune (mais historique de compte requis)",
+        "anciennete_min_mois": 12,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Demande 100% digitale via Ecobank Mobile",
+        "Taux bancaires compétitifs",
+        "Possibilité de renouvellement automatique",
+        "Accès à l'écosystème Ecobank (paiements, transferts)"
+      ],
+      "process": {
+        "etapes": [
+          "Ouvrir un compte Ecobank PME",
+          "Domicilier ses revenus pendant 3-6 mois",
+          "Faire la demande via l'app Ecobank Mobile",
+          "Validation automatique ou étude manuelle",
+          "Décaissement sur le compte"
+        ],
+        "documents": [
+          "IFU",
+          "RCCM",
+          "Relevés bancaires 6 mois",
+          "États financiers simplifiés"
+        ]
+      },
+      "tags": [
+        "digital",
+        "banque",
+        "pme",
+        "rapide",
+        "ecobank_mobile"
+      ]
+    },
+    {
+      "id": "boa_entreprendre",
+      "institution": {
+        "name": "BOA Bénin",
+        "type": "banque",
+        "logo": "boa.png",
+        "description": "Bank of Africa Bénin — réseau BOA/BMCE",
+        "contact": {
+          "telephone": "+229 21 31 32 28",
+          "site_web": "https://www.boabenin.com",
+          "siege": "Avenue Jean-Paul II, Cotonou"
+        },
+        "agences": [
+          "Cotonou JP2",
+          "Ganhi",
+          "Cadjèhoun",
+          "Calavi",
+          "Porto-Novo",
+          "Parakou",
+          "Bohicon"
+        ]
+      },
+      "product": {
+        "name": "BOA Entreprendre",
+        "description": "Solution de financement dédiée aux PME béninoises en croissance.",
+        "type": "credit_bancaire",
+        "target": "PME formalisées avec 2+ ans d'activité"
+      },
+      "conditions": {
+        "montant_min": 2000000,
+        "montant_max": 50000000,
+        "taux_annuel_min": 9,
+        "taux_annuel_max": 14,
+        "duree_min_mois": 12,
+        "duree_max_mois": 60,
+        "score_min": 60,
+        "requires_ifu": true,
+        "requires_rccm": true,
+        "requires_cnss": true,
+        "requires_bank_account": true,
+        "garantie": "Hypothèque, nantissement de fonds de commerce, ou caution bancaire",
+        "epargne_prealable": "Apport personnel 20-30%",
+        "anciennete_min_mois": 24,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Montants élevés jusqu'à 50M FCFA",
+        "Durée longue jusqu'à 5 ans",
+        "Taux négociable selon le profil",
+        "Accès au réseau BOA panafricain",
+        "Service dédié PME"
+      ],
+      "process": {
+        "etapes": [
+          "Prendre rendez-vous avec un conseiller PME",
+          "Présenter le business plan et les états financiers",
+          "Évaluation du dossier (15-21 jours)",
+          "Comité de crédit",
+          "Signature et décaissement"
+        ],
+        "documents": [
+          "IFU",
+          "RCCM",
+          "CNSS",
+          "États financiers 2 ans",
+          "Business plan",
+          "Relevés bancaires 12 mois",
+          "Titre de propriété ou nantissement"
+        ]
+      },
+      "tags": [
+        "banque",
+        "gros_montant",
+        "long_terme",
+        "formalise",
+        "croissance"
+      ]
+    },
+    {
+      "id": "coris_pme",
+      "institution": {
+        "name": "Coris Bank",
+        "type": "banque",
+        "logo": "coris.png",
+        "description": "Coris Bank International Bénin",
+        "contact": {
+          "telephone": "+229 21 31 55 00",
+          "site_web": "https://www.coris-bank.com",
+          "siege": "Avenue Steinmetz, Cotonou"
+        },
+        "agences": [
+          "Cotonou Steinmetz",
+          "Ganhi",
+          "Calavi",
+          "Porto-Novo"
+        ]
+      },
+      "product": {
+        "name": "Coris PME Plus",
+        "description": "Financement adapté aux PME pour investissement et fonds de roulement.",
+        "type": "credit_bancaire",
+        "target": "PME structurées avec comptabilité régulière"
+      },
+      "conditions": {
+        "montant_min": 3000000,
+        "montant_max": 40000000,
+        "taux_annuel_min": 8,
+        "taux_annuel_max": 13,
+        "duree_min_mois": 12,
+        "duree_max_mois": 60,
+        "score_min": 60,
+        "requires_ifu": true,
+        "requires_rccm": true,
+        "requires_cnss": false,
+        "requires_bank_account": true,
+        "garantie": "Garantie immobilière ou matérielle",
+        "epargne_prealable": "20%",
+        "anciennete_min_mois": 18,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Taux parmi les plus bas du marché",
+        "Flexibilité sur les garanties",
+        "Service client réactif",
+        "Possibilité de différé de 3 mois"
+      ],
+      "process": {
+        "etapes": [
+          "Contacter l'agence la plus proche",
+          "Présenter le dossier complet",
+          "Étude et visite terrain",
+          "Comité de crédit (10-15 jours)",
+          "Décaissement"
+        ],
+        "documents": [
+          "IFU",
+          "RCCM",
+          "États financiers",
+          "Relevés bancaires 6 mois",
+          "Garantie"
+        ]
+      },
+      "tags": [
+        "banque",
+        "taux_bas",
+        "investissement",
+        "formalise"
+      ]
+    },
+    {
+      "id": "fnm_micro",
+      "institution": {
+        "name": "FNM",
+        "type": "fonds_national",
+        "logo": "fnm.png",
+        "description": "Fonds National de la Microfinance — programme gouvernemental",
+        "contact": {
+          "telephone": "+229 21 31 89 50",
+          "site_web": "https://www.fnm.bj",
+          "siege": "Cotonou, Quartier Cadjèhoun"
+        },
+        "agences": [
+          "Cotonou",
+          "Porto-Novo",
+          "Parakou",
+          "Abomey",
+          "Natitingou",
+          "Lokossa"
+        ]
+      },
+      "product": {
+        "name": "Micro-Crédit National",
+        "description": "Programme gouvernemental de micro-crédit pour les populations vulnérables et les MPME.",
+        "type": "fonds_nationaux",
+        "target": "Femmes, jeunes, MPME en zone rurale et urbaine"
+      },
+      "conditions": {
+        "montant_min": 30000,
+        "montant_max": 3000000,
+        "taux_annuel_min": 3,
+        "taux_annuel_max": 8,
+        "duree_min_mois": 6,
+        "duree_max_mois": 24,
+        "score_min": 20,
+        "requires_ifu": false,
+        "requires_rccm": false,
+        "requires_cnss": false,
+        "requires_bank_account": false,
+        "garantie": "Caution solidaire ou épargne préalable minimale",
+        "epargne_prealable": "5-10%",
+        "anciennete_min_mois": 0,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Taux très bas (3-8%)",
+        "Accessible sans IFU ni RCCM",
+        "Programme gouvernemental — pérenne",
+        "Priorité aux femmes et jeunes",
+        "Pas de garantie matérielle"
+      ],
+      "process": {
+        "etapes": [
+          "Se rendre à l'antenne FNM ou chez un partenaire agréé",
+          "Constituer un groupe (si micro-crédit solidaire)",
+          "Remplir le formulaire et fournir les pièces",
+          "Formation en gestion (obligatoire, 2 jours)",
+          "Validation et décaissement"
+        ],
+        "documents": [
+          "Pièce d'identité",
+          "Photo",
+          "Attestation d'activité"
+        ]
+      },
+      "tags": [
+        "gouvernement",
+        "taux_bas",
+        "femmes",
+        "jeunes",
+        "accessible",
+        "formation"
+      ]
+    },
+    {
+      "id": "fnpeej_jeunes",
+      "institution": {
+        "name": "FNPEEJ",
+        "type": "fonds_national",
+        "logo": "fnpeej.png",
+        "description": "Fonds National de Promotion de l'Entreprise et de l'Emploi des Jeunes",
+        "contact": {
+          "telephone": "+229 21 30 04 51",
+          "site_web": "https://www.fnpeej.bj",
+          "siege": "Immeuble CNSS, Boulevard de la Marina, Cotonou"
+        },
+        "agences": [
+          "Cotonou",
+          "Porto-Novo",
+          "Parakou",
+          "Bohicon"
+        ]
+      },
+      "product": {
+        "name": "Crédit Jeune Entrepreneur",
+        "description": "Financement pour les jeunes entrepreneurs (18-40 ans) avec un projet viable.",
+        "type": "fonds_nationaux",
+        "target": "Jeunes entrepreneurs 18-40 ans avec business plan"
+      },
+      "conditions": {
+        "montant_min": 500000,
+        "montant_max": 20000000,
+        "taux_annuel_min": 3,
+        "taux_annuel_max": 5,
+        "duree_min_mois": 12,
+        "duree_max_mois": 48,
+        "score_min": 40,
+        "requires_ifu": true,
+        "requires_rccm": true,
+        "requires_cnss": false,
+        "requires_bank_account": true,
+        "garantie": "Business plan validé + formation FNPEEJ obligatoire",
+        "epargne_prealable": "10%",
+        "anciennete_min_mois": 0,
+        "secteurs_eligibles": [
+          "tous"
+        ]
+      },
+      "avantages": [
+        "Taux exceptionnel (3-5%)",
+        "Montants élevés jusqu'à 20M FCFA",
+        "Formation et accompagnement inclus",
+        "Différé de remboursement possible (3-6 mois)",
+        "Priorité aux projets innovants"
+      ],
+      "process": {
+        "etapes": [
+          "S'inscrire sur le portail FNPEEJ ou en agence",
+          "Préparer un business plan",
+          "Suivre la formation FNPEEJ (5 jours)",
+          "Déposer le dossier complet",
+          "Étude et comité (15-30 jours)",
+          "Décaissement"
+        ],
+        "documents": [
+          "IFU",
+          "RCCM",
+          "Business plan détaillé",
+          "Pièce d'identité",
+          "Diplômes/attestations",
+          "Preuve d'âge (18-40 ans)"
+        ]
+      },
+      "tags": [
+        "jeunes",
+        "taux_tres_bas",
+        "formation",
+        "innovation",
+        "business_plan"
+      ]
+    }
+  ],
+  "last_updated": "2026-03-24T07:10:36.537651+00:00"
+}
